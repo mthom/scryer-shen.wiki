@@ -346,7 +346,7 @@ curried:apply : ((h-list [number]) --> (number --> number))
 
 If we wanted to bring the (h-mappable [T|Ts] R) <--> (T --> ... --> R)
 mapping closer to an isomorphic correspondence, we could use the dif/2
-constraint provided by [[http://scryer.pl/debug][Scryer Prolog's dif library]]. dif/2 provides
+constraint provided by [[http://scryer.pl/dif][Scryer Prolog's dif library]]. dif/2 provides
 /declarative disequality/ between Prolog terms, allowing inequality
 between select terms to be enforced without giving up the [[https://www.metalevel.at/prolog/purity][logical
 purity]] of the resulting Prolog predicates.
