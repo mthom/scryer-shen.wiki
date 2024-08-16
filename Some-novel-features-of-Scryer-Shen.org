@@ -403,8 +403,8 @@ manner of other apply boasting Lisps, is
 
 Note that the previous definition did not need an empty h-list case
 since the type (h-list [T|Ts]) only admits non-empty lists. For that
-reason, the previous apply could only apply functions of minimum
-arity 1.
+reason, the previous apply could only apply functions of
+arity 1 and above.
 
 ** Summary of work
 
