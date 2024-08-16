@@ -386,7 +386,7 @@ do so in either mode of the double-sided rules.
 It is also worth noting how these changes take advantage of Scryer
 Shen's support for arbitrary Prolog functors. Specifically the Prolog
 functor (-->)/2 is used to prevent result types R from being unified
-to function types.
+to function types with at least one argument.
 
 ** General definition of apply
 
