@@ -1,5 +1,3 @@
-#+title: Novel features of the Scryer Shen Type Checker
-
 This article motivates and explains several of the novel features of
 Scryer Shen by illustrating their use in an advanced type theory.
 
