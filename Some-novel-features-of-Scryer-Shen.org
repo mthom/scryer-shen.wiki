@@ -71,7 +71,7 @@ the values of type (h-list L) yielding a value of type R. By varying
 its L and R parameters, the h-mappable type family captures the entire
 family of Shen function types (albeit non-isomorphically thanks to
 currying). Any Shen function can be typed this way, so h-mappable is
-one representation of our sought variadic function type.
+one manifestation of our sought variadic function type.
 
 Suppose we want to prove that (fn +) : (h-mappable [T|Ts] R) for some
 argument types [T|Ts] and result type R, where the type variables T,
