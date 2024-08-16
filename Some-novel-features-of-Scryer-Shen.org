@@ -25,7 +25,7 @@ true : boolean
 The difficulty of implementing a type-safe apply in Shen is partly
 that Shen has no in-built concept of variadic functions at the type
 level. At first glance this doesn't appear to be true; one can enter
-(+ 1 2 3 4 5) at the REPL and get back 15 : number with (tc \+) on. But
+(+ 1 2 3 4 5) at the REPL and get back 15 : number when type checking is turned on. But
 this is something of an illusion: that the form (+ 1 2 3 4 5) type
 checks in Shen with no extraneous type theory defined is because a
 reader macro expands it to (+ 1 (+ 2 (+ 3 (+ 4 5)))) which is then
